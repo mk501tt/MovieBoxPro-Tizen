@@ -74,7 +74,7 @@ See the build and compatibility guides in `docs/` when the source tree is availa
 
 ## Credits and licensing
 
-Created and maintained by **Mustafa**. Original project contributions are intended for open-source licensing once ownership and third-party compatibility have been established. A project-wide license is not yet asserted. Existing upstream copyright and license notices remain in effect; see `THIRD_PARTY.md`.
+Created and maintained by **mk501tt**. Original project contributions are intended for open-source licensing once ownership and third-party compatibility have been established. A project-wide license is not yet asserted. Existing upstream copyright and license notices remain in effect; see `THIRD_PARTY.md`.
 
 ## Disclaimer
 
