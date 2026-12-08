@@ -12,7 +12,7 @@ The application combines a Lightning-based catalog interface with Samsung's nati
 - Lightning-based home, movie and TV show browsing
 - Search, collections, watchlists and continue watching
 - TV remote navigation and focus management
-- QR code and pairing-code sign-in (requires authorized service configuration)
+- QR code and pairing-code sign-in
 - Samsung AVPlay playback with audio and subtitle controls
 - Episode selection, playback settings and restart controls
 - Artwork caching and a dark, television-oriented interface
