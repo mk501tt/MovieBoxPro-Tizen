@@ -6,7 +6,6 @@ MovieBoxPro for Tizen is an independent hobby project that brings a remote-frien
 
 The application combines a Lightning-based catalog interface with Samsung's native AVPlay engine. The goal is a responsive, television-first experience, including on older Samsung hardware.
 
-> **Project status:** v1.0.23 release candidate. This repository is currently intended for private development and authorized testing. Public redistribution of the inherited client bundle, branding and service integration is pending rights and security review. The sanitized source does not include live service credentials; its live sign-in is unavailable unless an authorized configuration is supplied. Do not publish credential-bearing WGT files.
 
 ## Features
 
